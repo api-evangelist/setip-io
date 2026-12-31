@@ -64,5 +64,163 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EmailMCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://setip.io/
+EmailMCP is a hosted Model Context Protocol (MCP) email service from Setip.io (SETIPIO LLC), the self-hosted infrastructure platform founded by Nicolas Fodor. It lets AI agents such as Claude Code, Codex and Cursor send, read, search, summarize and manage email through a streamable-HTTP MCP endpoint at mcp.setip.io, authenticated with an EmailMCP bearer token, with reading tools available free and sending on a paid monthly or yearly plan. It is backed by pluggable providers including Mailgun, SendGrid, SES and Gmail, and is listed in the official MCP registry as io.setip/emailmcp.
+
+**Areas:** Company · Email · MCP · Model Context Protocol · AI Agents · Email Automation · Hosted Service
+
+## EmailMCP on APIs.io
+
+Everything profiled for EmailMCP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/setip-io/](https://apis.io/providers/setip-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (22)
+
+- [EmailMCP Hosted MCP Server](https://apis.io/apis/setip-io/emailmcp-hosted-mcp-server/) — Hosted streamable-HTTP Model Context Protocol server for EmailMCP, authenticated with an EmailMCP bearer token (EMAILMCP_MCP_TOKEN); it publishes its 59…
+- [EmailMCP /api/backups API](https://apis.io/apis/setip-io/setip-io-api-backups-api/) — LXC Container Backup Management
+- [EmailMCP /api/data API](https://apis.io/apis/setip-io/setip-io-api-data-api/) — Raw Data Store Access
+- [EmailMCP /api/diagnostics API](https://apis.io/apis/setip-io/setip-io-api-diagnostics-api/) — Network & DNS diagnostics
+- [EmailMCP /api/pocs/{poc Id}/buckets API](https://apis.io/apis/setip-io/setip-io-api-pocs-pocid-buckets-api/) — App Hosting & Deployment
+- [EmailMCP /api/pocs/{poc Id}/wireguard API](https://apis.io/apis/setip-io/setip-io-api-pocs-pocid-wireguard-api/) — VPN & Peer Management
+- [EmailMCP /api/sync API](https://apis.io/apis/setip-io/setip-io-api-sync-api/) — Multi-node sync, replication & reconciliation
+- [EmailMCP /api/urlyup API](https://apis.io/apis/setip-io/setip-io-api-urlyup-api/) — URLyup free WireGuard tunnel management
+- [EmailMCP Dns API](https://apis.io/apis/setip-io/setip-io-dns-api/) — The Dns API from EmailMCP, for dns.
+- [EmailMCP Envs API](https://apis.io/apis/setip-io/setip-io-envs-api/) — The Envs API from EmailMCP, for envs.
+- [EmailMCP Har Logs API](https://apis.io/apis/setip-io/setip-io-har-logs-api/) — The Har Logs API from EmailMCP, for har logs.
+- [EmailMCP Har Logs Stats API](https://apis.io/apis/setip-io/setip-io-har-logs-stats-api/) — The Har Logs Stats API from EmailMCP, for har logs stats.
+- [EmailMCP Health API](https://apis.io/apis/setip-io/setip-io-health-api/) — The Health API from EmailMCP, for health.
+- [EmailMCP Leads API](https://apis.io/apis/setip-io/setip-io-leads-api/) — The Leads API from EmailMCP, for leads.
+- [EmailMCP Poc API](https://apis.io/apis/setip-io/setip-io-poc-api/) — The Poc API from EmailMCP, for poc.
+- [EmailMCP Poc Hashes API](https://apis.io/apis/setip-io/setip-io-poc-hashes-api/) — The Poc Hashes API from EmailMCP, for poc hashes.
+- [EmailMCP Pocs API](https://apis.io/apis/setip-io/setip-io-pocs-api/) — The Pocs API from EmailMCP, for pocs.
+- [EmailMCP Public Pages API](https://apis.io/apis/setip-io/setip-io-public-pages-api/) — Public HTML pages (no auth required)
+- [EmailMCP Reddit Intel API](https://apis.io/apis/setip-io/setip-io-reddit-intel-api/) — The Reddit Intel API from EmailMCP, for reddit intel.
+- [EmailMCP Test API](https://apis.io/apis/setip-io/setip-io-test-api/) — The Test API from EmailMCP, for test.
+- [EmailMCP Waf API](https://apis.io/apis/setip-io/setip-io-waf-api/) — The Waf API from EmailMCP, for waf.
+- [EmailMCP Wg API](https://apis.io/apis/setip-io/setip-io-wg-api/) — The Wg API from EmailMCP, for wg.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [EmailMCP Agentic Access](https://apis.io/agentic-access/setip-io/setip-io-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [StoreInfo](https://apis.io/schemas/setip-io/setip-io-store-info/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Setip Io Context](https://apis.io/jsonld/setip-io/setip-io-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [EmailMCP Api Overlay](https://apis.io/overlays/setip-io/setip-io-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [EmailMCP API Rules](https://apis.io/rules/setip-io/setip-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [EmailMCP Authentication](https://apis.io/security/setip-io/setip-io-authentication/)
+- [EmailMCP Domain Security](https://apis.io/security/setip-io/setip-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [EmailMCP Plans Pricing](https://apis.io/plans/setip-io/setip-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [EmailMCP Rate Limits](https://apis.io/rate-limits/setip-io/setip-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://mail.setip.io/)
+- [Documentation](https://mcp.setip.io/)
+- [Sign up](https://mail.setip.io/auth.html)
+- [Terms of service](https://mail.setip.io/terms.html)
+
+## API Evangelist rating
+
+**Kin Score 42.3** — developing · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 53.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 20.9 |
+| Access clarity | 34.5 |
+
+**Agent readiness 32.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 17.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/setip-io/](https://apis.io/providers/setip-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EmailMCP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/setip-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
